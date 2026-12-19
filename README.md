@@ -80,6 +80,8 @@ This repository provides a curated list of resources related to DNA storage, wit
 - [Storage-D](https://github.com/DNAstorage-iSynBio/Storage-D)
 - [TrellisBMA](https://github.com/microsoft/TrellisBMA)
 - [Soft-decision-data-readout-for-DNA-storage](https://github.com/TJU-QiGe/Soft-decision-data-readout-for-DNA-storage)
+- [SynthHelix-Q](https://github.com) - Zero-server DNA digital data storage codec and 512-bit SHA3-512 bio-entropy Python SDK (`pip install synthhelix-q`).
+
 
 # Blogs
 - [dna-data-storage](https://blog.igem.org/blog/2022/9/7/dna-data-storage)
